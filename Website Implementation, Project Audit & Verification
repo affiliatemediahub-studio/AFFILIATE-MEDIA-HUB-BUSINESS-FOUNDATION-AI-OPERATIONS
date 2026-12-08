@@ -1,0 +1,158 @@
+# ROUND 50 — WEBSITE IMPLEMENTATION, PROJECT AUDIT & VERIFICATION
+
+Continue developing the existing Affiliate Media Hub Business Foundation & AI Operations website.
+
+This is an existing project. Do not create a replacement website or a separate application.
+
+## PRIMARY OBJECTIVE
+
+Review the existing GitHub repository and determine which of the development requirements from Rounds 1–49 have actually been implemented in the website.
+
+IMPORTANT DISTINCTION:
+
+A saved prompt, Markdown file, documentation file, or GitHub commit message is not proof that a website feature has been implemented.
+
+The objective is to build and verify actual working application functionality.
+
+## 1. INSPECT THE EXISTING PROJECT
+
+Before making changes:
+
+- Inspect the repository structure.
+- Identify the application framework and entry points.
+- Identify existing pages, components, and modules.
+- Identify current data storage and integrations.
+- Identify existing AI employee configurations.
+- Identify incomplete or placeholder features.
+- Identify existing documentation and development-round files.
+
+Do not assume a feature exists simply because its prompt has been saved.
+
+## 2. CREATE A DEVELOPMENT INVENTORY
+
+Create a development inventory showing:
+
+- Development round.
+- Requested functionality.
+- Relevant application files.
+- Implementation status.
+- Testing status.
+- Outstanding requirements.
+
+Use these statuses:
+
+- Not started.
+- Documentation only.
+- Partially implemented.
+- Implemented.
+- Tested and verified.
+- Blocked.
+
+Do not mark a feature as verified without evidence.
+
+## 3. REVIEW ROUNDS 46–49
+
+Specifically inspect these four development areas:
+
+ROUND 46:
+Business Documentation & Learning Center.
+
+ROUND 47:
+Daily Business Operations & Accountability.
+
+ROUND 48:
+AI Employee Communication & Coordination.
+
+ROUND 49:
+Business Performance & Financial Management.
+
+Determine whether these features exist in actual application code or only in documentation.
+
+## 4. IMPLEMENTATION REQUIREMENTS
+
+Where functionality is missing, implement the necessary application code.
+
+Prioritize:
+
+- Working website pages.
+- Functional navigation.
+- Persistent data storage.
+- Working task management.
+- Employee assignment records.
+- Communication and handoff records.
+- Business income and expense tracking.
+- Business learning documentation.
+- Export functionality where supported.
+- Owner approval controls.
+
+Do not create fake functionality or decorative buttons that do nothing.
+
+Do not claim AI employees are communicating autonomously unless actual working communication infrastructure exists.
+
+## 5. PRESERVE EXISTING BUSINESS STRUCTURE
+
+Maintain all seven AI employee roles:
+
+- Ziva — Chief Coordinator.
+- Gina — Finance.
+- Susan — Administration.
+- Sienna — Household and Bills.
+- Lisa — Jobs and Career.
+- Alisha — Creative Media.
+- Lauren — Planning and Follow-up.
+
+Preserve the existing CRM, business records, and working integrations.
+
+Hank retains final approval authority.
+
+Do not delete existing data or introduce paid services without approval.
+
+## 6. WEBSITE TESTING
+
+Test the actual application:
+
+1. Does the website build successfully?
+2. Does navigation work?
+3. Do the existing pages load?
+4. Does data save and remain available after refreshing?
+5. Do task and employee records function?
+6. Do financial calculations work with clearly labeled sample data?
+7. Do export functions produce usable documents?
+8. Are owner approval restrictions enforced?
+9. Are there broken links, buttons, or errors?
+
+Use actual test results, not assumptions.
+
+## 7. DEVELOPMENT DOCUMENTATION
+
+Create or update a permanent project development record containing:
+
+- Repository structure.
+- Implemented features.
+- Outstanding features.
+- Files modified.
+- Tests performed.
+- Test results.
+- Known limitations.
+- Recommended next development steps.
+
+Keep the original development prompts available for future NotebookLM training.
+
+## 8. COMPLETION REPORT
+
+Provide Hank with:
+
+1. What was inspected.
+2. What was actually implemented.
+3. Which application files were modified.
+4. What tests passed.
+5. What tests failed.
+6. What remains incomplete.
+7. Whether the website builds successfully.
+8. What Round 51 should address.
+
+Do not claim successful implementation without evidence.
+
+Do not replace working code merely to simplify the project.
+
+Preserve all existing work and make changes incrementally.
