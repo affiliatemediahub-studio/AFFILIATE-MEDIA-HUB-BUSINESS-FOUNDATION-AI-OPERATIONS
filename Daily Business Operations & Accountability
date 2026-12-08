@@ -1,0 +1,77 @@
+# ROUND 47 — DAILY BUSINESS OPERATIONS & ACCOUNTABILITY CENTER
+
+Continue developing the existing Ziva Command & Creative Hub. Preserve all existing modules and Round 46 documentation features.
+
+## OBJECTIVE
+Create a central daily operations system that allows Hank to manage the business, monitor all seven AI employees, track assignments, and verify completed work.
+
+## REQUIRED FEATURES
+
+### 1. Daily Operations Dashboard
+- Today's priorities.
+- Pending assignments.
+- Completed assignments.
+- Overdue tasks.
+- Important notifications.
+- Daily progress summary.
+
+### 2. Seven AI Employee Task Management
+- Ziva: Chief Coordinator.
+- Gina: Finance and banking summaries.
+- Susan: Administration and email organization.
+- Sienna: Household and bills.
+- Lisa: Jobs and career.
+- Alisha: Creative media.
+- Lauren: Planning and follow-up.
+
+Each employee must have:
+- Assigned tasks.
+- Current status.
+- Work history.
+- Completed work.
+- Outstanding work.
+- Next assignment.
+
+### 3. Proof of Work
+Every completed task should record:
+- Task description.
+- Assigned employee.
+- Completion date.
+- Actual result.
+- Supporting document or file reference when available.
+
+Never mark work complete simply because an agent reports that it is working.
+
+### 4. Daily Business Reports
+Generate an organized daily report showing:
+- Work completed.
+- Work remaining.
+- Problems encountered.
+- Decisions requiring Hank's approval.
+- Recommended next steps.
+
+### 5. Round 46 Documentation Integration
+Completed tasks and important business decisions should be available for the Business Learning Library and NotebookLM export preparation.
+
+### 6. Owner Approval Center
+Hank retains final authority.
+No external emails, payments, deletions, or account modifications without explicit approval.
+
+### 7. Technical Requirements
+- Inspect the existing application before making changes.
+- Reuse existing components and storage.
+- Avoid duplicate task systems.
+- Preserve existing CRM integrations.
+- Do not introduce paid subscriptions or paid APIs.
+- Preserve existing agent configurations.
+
+## COMPLETION REPORT
+Report:
+1. What was implemented.
+2. Where each feature appears.
+3. What was tested.
+4. What remains incomplete.
+5. Whether existing features still work.
+6. Recommended Round 48.
+
+Do not claim successful execution without verification.
