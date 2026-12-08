@@ -1,0 +1,116 @@
+# ROUND 48 — AI EMPLOYEE COMMUNICATION & COORDINATION CENTER
+
+Continue developing the existing Ziva Command & Creative Hub.
+
+Do not create a separate application or replace existing working modules.
+
+## 1. CENTRAL COMMUNICATION CENTER
+
+Create a shared communication area where all seven AI employees can:
+- Receive assignments from Ziva.
+- Submit progress updates.
+- Report completed work.
+- Identify problems or missing information.
+- Request assistance from another employee.
+- Send recommendations to Ziva.
+
+All communication must be recorded and retrievable.
+
+## 2. ZIVA — CHIEF COORDINATOR
+
+Ziva remains the central coordinator and owner-authorized management assistant.
+
+Ziva must:
+- Review incoming employee reports.
+- Assign and coordinate tasks.
+- Identify duplicate assignments.
+- Track outstanding work.
+- Identify conflicts between employee assignments.
+- Prepare summaries for Hank.
+- Request Hank's approval when required.
+
+Ziva must not claim an employee completed work without verifiable results.
+
+## 3. EMPLOYEE HANDOFF SYSTEM
+
+Create a structured handoff process.
+
+Every handoff must contain:
+- Sending employee.
+- Receiving employee.
+- Task or project name.
+- Instructions.
+- Supporting files or references.
+- Current progress.
+- Expected next action.
+- Handoff status.
+
+The receiving employee must acknowledge receipt before the handoff is considered accepted.
+
+## 4. COMMUNICATION HISTORY
+
+Maintain a searchable history organized by:
+- Employee.
+- Project.
+- Date.
+- Task.
+- Status.
+
+Preserve previous records and prevent accidental duplication.
+
+## 5. ALERTS AND NOTIFICATIONS
+
+Notify Ziva when:
+- An employee needs assistance.
+- A task is blocked.
+- A deadline is approaching.
+- Two employees are working on overlapping assignments.
+- Hank's approval is required.
+
+## 6. OWNER CONTROL AND SECURITY
+
+Hank retains final authority.
+
+No employee may independently:
+- Send external emails.
+- Make payments.
+- Delete records.
+- Modify external accounts.
+- Approve financial transactions.
+
+Require explicit Hank approval for restricted actions.
+
+## 7. INTEGRATION
+
+Connect this system to existing:
+- Daily Operations Dashboard.
+- Task Management.
+- Proof of Work.
+- Business Learning Library.
+- Round Archive.
+
+Do not build duplicate systems.
+
+Do not introduce paid subscriptions or paid APIs.
+
+## 8. TESTING AND COMPLETION REPORT
+
+Test:
+1. Employee-to-Ziva communication.
+2. Task assignment and acknowledgment.
+3. Employee handoffs.
+4. Communication history.
+5. Duplicate task detection.
+6. Approval restrictions.
+7. Existing dashboard compatibility.
+
+Clearly distinguish simulated tests from actual working AI-agent communication.
+
+Report:
+- What was implemented.
+- What was tested.
+- What works.
+- What remains incomplete.
+- Recommended Round 49.
+
+Never report unverified functionality as complete.
