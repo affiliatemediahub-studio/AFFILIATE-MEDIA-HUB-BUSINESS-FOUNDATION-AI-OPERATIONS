@@ -1,0 +1,54 @@
+# ROUND 46 — BUSINESS BUILD DOCUMENTATION & LEARNING CENTER
+
+Continue developing the existing Ziva Command & Creative Hub. Do not create a separate application or replace existing modules.
+
+## PURPOSE
+Create a permanent documentation system that preserves every business development round and makes the information available for future training and learning through NotebookLM.
+
+## REQUIRED FEATURES
+
+1. **Round Archive**
+   - Record each development round.
+   - Preserve the complete original building prompt.
+   - Record the purpose of the round.
+   - Record decisions and instructions.
+   - Record completed work and outstanding work.
+   - Record the next development step.
+
+2. **Business Learning Library**
+   - Organize completed rounds into chronological lessons.
+   - Preserve explanations of how features work.
+   - Keep technical instructions and business procedures.
+   - Make records easy to retrieve.
+
+3. **NotebookLM Preparation**
+   - Provide clean, organized, downloadable or exportable documents.
+   - Organize records so they can become NotebookLM sources.
+   - Prepare material suitable for future training videos and presentations.
+   - Never claim a document has been uploaded or synchronized unless that operation has actually succeeded.
+
+4. **Approval and Security**
+   - Preserve Hank's approval authority.
+   - Do not delete existing business records.
+   - Do not send emails or modify external accounts without Hank's approval.
+
+5. **Existing System Compatibility**
+   - Keep the seven existing AI employees.
+   - Preserve the existing Google Sheets CRM and business structure.
+   - Do not introduce paid services or additional subscriptions.
+   - Maintain compatibility with the current Hub.
+
+## COMPLETION REQUIREMENTS
+
+Before making changes, inspect the existing application structure.
+
+Implement only what is missing. Preserve existing working features.
+
+After implementation, report:
+- What was changed.
+- Where the new features appear.
+- What was tested.
+- What remains incomplete.
+- What Round 47 should address.
+
+Do not report unverified functionality as completed.
