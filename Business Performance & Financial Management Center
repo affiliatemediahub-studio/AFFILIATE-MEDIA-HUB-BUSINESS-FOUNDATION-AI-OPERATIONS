@@ -1,0 +1,130 @@
+# ROUND 49 — BUSINESS PERFORMANCE & FINANCIAL MANAGEMENT CENTER
+
+Continue developing the existing Ziva Command & Creative Hub.
+
+Do not create a separate application, replace existing modules, or disrupt existing working features.
+
+## 1. BUSINESS FINANCIAL DASHBOARD
+
+Create a business financial dashboard showing:
+
+- Monthly income.
+- Monthly expenses.
+- Operating costs.
+- Net business income.
+- Outstanding payments.
+- Expected income.
+- Monthly financial summaries.
+
+Clearly distinguish actual money received from projected or expected income.
+
+## 2. INCOME TRACKING
+
+Create an income tracking system that records:
+
+- Income source.
+- Business activity.
+- Date received.
+- Amount received.
+- Payment status.
+- Supporting documentation.
+
+Allow Hank to review income by month, quarter, and year.
+
+## 3. BUSINESS EXPENSE TRACKING
+
+Track:
+- Software subscriptions.
+- Advertising expenses.
+- Equipment purchases.
+- Business services.
+- Other approved operating expenses.
+
+Include expense categories and monthly totals.
+
+Do not assume personal household expenses are business expenses.
+
+## 4. REVENUE OPPORTUNITY TRACKER
+
+Create a system to track potential income opportunities, including:
+
+- AI services.
+- Digital products.
+- Video content.
+- Affiliate marketing.
+- Online business opportunities.
+- Other approved business ideas.
+
+Each opportunity should include:
+- Description.
+- Potential revenue model.
+- Startup costs.
+- Required work.
+- Current status.
+- Next action.
+
+Clearly identify estimates as estimates, not guaranteed income.
+
+## 5. FINANCIAL REPORTING
+
+Generate:
+- Daily financial activity summaries.
+- Weekly business performance reports.
+- Monthly income and expense summaries.
+- Revenue opportunity reports.
+
+Allow reports to be exported for business records and future NotebookLM training.
+
+## 6. OWNER APPROVAL
+
+Hank retains full financial authority.
+
+AI employees may:
+- Organize financial information.
+- Prepare summaries.
+- Identify potential savings.
+- Recommend business opportunities.
+
+AI employees may not:
+- Transfer money.
+- Purchase subscriptions.
+- Make payments.
+- Open financial accounts.
+- Modify banking information.
+
+All financial actions require Hank's explicit approval.
+
+## 7. INTEGRATION
+
+Integrate with:
+- Daily Operations Dashboard.
+- Employee Task Management.
+- Proof of Work.
+- Business Learning Library.
+- Round Archive.
+
+Reuse existing components and storage wherever possible.
+
+Do not introduce paid APIs, paid subscriptions, or external financial connections without Hank's approval.
+
+## 8. TESTING AND COMPLETION REPORT
+
+Test:
+1. Income entry and calculations.
+2. Expense categorization.
+3. Monthly reporting.
+4. Revenue opportunity tracking.
+5. Export functionality.
+6. Owner approval restrictions.
+7. Compatibility with existing modules.
+
+Use clearly labeled sample data for testing. Never present sample data as actual business finances.
+
+Report:
+- What was implemented.
+- What was tested.
+- What works.
+- What remains incomplete.
+- Recommended Round 50.
+
+Never claim unverified functionality is complete.
